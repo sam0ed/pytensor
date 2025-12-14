@@ -4151,6 +4151,7 @@ def nan_to_num(x, nan=0.0, posinf=None, neginf=None):
 
 # NumPy logical aliases
 square = sqr
+multiply = mul
 
 bitwise_and = and_
 bitwise_or = or_
@@ -4272,6 +4273,7 @@ __all__ = [
     "minimum",
     "mod",
     "mul",
+    "multiply",
     "nan_to_num",
     "neg",
     "neq",
